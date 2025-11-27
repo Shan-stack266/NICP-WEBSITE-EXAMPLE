@@ -1,0 +1,183 @@
+/* ===== GLOBAL STYLE (Includes smooth scrolling) ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-weight: 600;
+    color: #222;
+}
+
+/* ---------------------------------------------------- */
+/* ===== HEADER (BUTTON NOW APPEARS AT THE VERY TOP) ===== */
+/* ---------------------------------------------------- */
+header {
+    /* === Positioning: Content aligns to the top === */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Ensures content starts from the top */
+    
+    /* 1. Image Source & Sizing */
+    background-image: url(img/NCIP\ \(1\).webp); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    
+    /* 2. Overlay Effect for Contrast */
+    background-color: rgba(255, 255, 255, 0.7); 
+    background-blend-mode: multiply; 
+
+
+    color: rgb(223, 218, 218);
+    text-align: center;
+    
+    /* ADJUSTED: Reduced top padding to move content closer to the top edge */
+    padding: 30px 20px; 
+    min-height: 700px; 
+    
+    border-bottom: 4px solid #002952;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s ease;
+    
+    /* Ensure text is readable even if image is busy */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6); 
+}
+
+header:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+
+/* -------------------------------------------------- */
+/* ===== NAVIGATION BUTTON STYLES (Reordered to Top) ===== */
+/* -------------------------------------------------- */
+
+.header-nav-buttons {
+    /* KEY CHANGE 1: Forces this element to be displayed first (at the top) 
+       since the parent 'header' is a flex container with flex-direction: column. */
+    order: -1; 
+    
+    /* Removed top margin to stick it close to the top edge of the padding */
+    margin-top: 0; 
+    
+    /* Added margin to the bottom to create space between the button and the title */
+    margin-bottom: 20px;
+    
+    display: flex; 
+    justify-content: center; 
+    
+    gap: 25px; 
+    flex-wrap: wrap; 
+}
+
+.nav-button {
+    /* Styling adjusted based on your last request */
+    background: #ee4b4b; 
+    color: white; 
+    
+    padding: 10px 10px; 
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 400;
+    box-shadow: 0 1px 3px rgba(105, 88, 88, 0.3);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-button:hover {
+    background: #d57252; 
+    color: white;
+    transform: translateY(-1px); 
+    box-shadow: 0 3px 5px rgba(0,0,0,0.4);
+}
+
+/* ===== MAIN CONTENT BOXES ===== */
+section {
+    background: white;
+    padding: 25px;
+    margin: 25px auto;
+    width: 85%;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for sections */
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* ===== TIMELINE (Color updated to match button color) ===== */
+.timeline {
+    margin-left: 20px;
+    padding-left: 20px;
+    border-left: 3px solid #ca5a37; 
+}
+
+.timeline-item {
+    margin-bottom: 18px;
+    position: relative;
+}
+
+/* Bullet circle */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -13px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: #ca5a37; 
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+
+/* Hover effect for timeline items */
+.timeline-item:hover::before {
+    background: #a74d32; 
+    transform: scale(1.2);
+}
+
+/* ===== LISTS (Color updated to match button color) ===== */
+ul li {
+    margin-bottom: 10px;
+    transition: 0.2s ease;
+}
+
+ul li:hover {
+    padding-left: 8px;
+    color: #ca5a37; 
+    font-weight: 500;
+}
+
+/* ===== LINKS (Color updated to match button color) */
+a {
+    color: #ca5a37; 
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #a74d32; 
+    text-decoration: underline;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #003d80;
+    color: white;
+    margin-top: 40px;
+    font-size: 14px;
+}
